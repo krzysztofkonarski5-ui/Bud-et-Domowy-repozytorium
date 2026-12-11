@@ -1,0 +1,17 @@
+# Skompilowane pliki Javy
+*.class
+*.jar
+*.war
+*.ear
+bin/
+out/
+target/
+
+# Pliki konfiguracyjne edytorów (VS Code / IntelliJ)
+.vscode/
+.idea/
+*.iml
+
+# Pliki systemowe
+.DS_Store
+Thumbs.db
