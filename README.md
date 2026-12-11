@@ -1,11 +1,9 @@
-# Budżet Domowy repozytorium
 # Budżet domowy - menedżer finansów
 
-Projekt z przedmiotu Programowanie Obiektowe (temat nr 15).
 
 ## Skład grupy
-- [Imię Nazwisko 1] ([nr albumu])
-- [Imię Nazwisko 2] ([nr albumu])
+- Krzysztof Konarski 170582
+- Adam Gałanik 170631
 
 ## Planowane funkcjonalności
 - Zarządzanie kontami finansowymi (dodawanie, usuwanie, podgląd salda)
